@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Planety</title>
+    <style>
+        body {
+            background: #f0f8ff;
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        .cards-container {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .planet-card {
+            background: #e3f2fd;
+            border-radius: 24px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+            width: 400px;
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            margin-bottom: 24px;
+            overflow: hidden;
+            transition: box-shadow 0.2s;
+        }
+        .planet-card img {
+            width: 80%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            border-top-left-radius: 24px;
+            border-top-right-radius: 24px;
+        }
+        .planet-name {
+            padding: 24px 24px 20px 24px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #1565c0;
+            letter-spacing: 1px;
+        }
+        @media (max-width: 900px) {
+            .cards-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .planet-card {
+                width: 90vw;
+                max-width: 400px;
+            }
+        }/* styles.css */
+body {
+  background-color: #121212;
+  color: rgb(0, 0, 0);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 32px 0;
+    font-size: 1rem;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    color: black; /* Nastaví barvu textu na černou v celé tabulce */
+}
+th, td {
+    padding: 12px 16px;
+    text-align: center;
+}
+th {
+    background: #788594;
+    color: #ffffff;
+    font-weight: bold;
+}
+tr:nth-child(odd) td {
+    background: #000000;
+}
+tr:nth-child(even) td {
+    background: #ff0400;
+    color: #fff;
+}
+tr:nth-child(3n) td {
+    background: #1565c0;
+    color: #fff;
+}
+td:nth-child(2),
+td:nth-child(5),
+td:nth-child(8) {
+    font-weight: bold;
+}
+th, td {
+    border: 1px solid #1565c0;
+
+}
+tr:nth-child(6) td {
+    background: #ff0000 !important;
+    color: #fff !important;
+}
+tr:nth-child(2) td,
+tr:nth-child(5) td,
+tr:nth-child(8) td {
+    background: #fff !important;
+    color: #1565c0 !important;
+}
+tr:nth-child(5) td {
+    background: #fffefe !important;
+    color: #1565c0 !important;
+}
+tr:nth-child(2) td {
+    background: #fff !important;
+    color: #1565c0 !important;
+}
+tr:nth-child(3) td {
+    background: #ff0400 !important;
+    color: #fff !important;
+}
+tr:nth-child(4) td {
+    background: #1565c0 !important;
+    color: #fff !important;
+}
+tr:nth-child(5) td {
+    background: #fff !important;
+    color: #1565c0 !important;
+}
+tr:nth-child(6) td {
+    background: #ff0400 !important;
+    color: #fff !important;
+}
+tr:nth-child(7) td {
+    background: #1565c0 !important;
+    color: #fff !important;
+}
+tr:nth-child(8) td {
+    background: #fff !important;
+    color: #1565c0 !important;
+}
+tr:nth-child(9) td {
+    background: #ff0400 !important;
+    color: #fff !important;
+}
+tr:nth-child(10) td {
+    background: #1565c0 !important;
+    color: #fff !important;
+}
+table th, table td {
+    border-right: 2px solid #495058;
+}
+table th:last-child, table td:last-child {
+    border-right: none;
+}
+/* Zvýraznění i-tých řádků v tabulce */
+tr:nth-child(2n) td {
+    border-bottom: 3px solid hsl(34, 6%, 51%);
+}
+table, th, td {
+    border: 2px solid #495058;
+}
+.header-bar {
+    background: #b0bec5 !important;
+    color: #222a35 !important;
+}
+body, th, td {
+    color: #111 !important;
+
+}
+
+  
+
+
+</style>
+</head>
+<body>
+    <!-- Favicon is already set in the <head> and title is present -->
+    <!-- Centered header bar -->
+    <div style="background:#222a35; color:#fff; padding:32px 0; text-align:center; font-size:2.2rem; font-weight:bold; letter-spacing:2px; margin-bottom:40px; border-radius:16px;">
+        Planety Sluneční soustavy
+        <!-- Centered header bar -->
+    <span style="display:block; font-size:1rem; font-weight:normal; margin-top:12px; color:#b0bec5;">
+        
+    </span>
+    </div>
+    <div class="cards-container">
+        <div class="planet-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Mercury_in_color_-_Prockter07-edit1.jpg/250px-Mercury_in_color_-_Prockter07-edit1.jpg"
+                    alt="Merkur">
+            <div class="planet-name">Merkur</div>
+        </div>
+        <div class="planet-card">
+            <img src="https://media.istockphoto.com/id/171149710/cs/fotografie/venu%C5%A1e.jpg?s=612x612&w=0&k=20&c=90v0T61WXxW2DwpoWbX3i9Ft4aSMfnywKrY4EWQl3q4=" alt="Venuše">
+            <div class="planet-name">Venuše</div>
+        </div>
+        <div class="planet-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg" alt="Země">
+            <div class="planet-name">Země</div>
+        </div>
+        <div class="planet-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg" alt="Mars">
+            <div class="planet-name">Mars</div>
+        </div>
+        <div class="planet-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg" alt="Jupiter">
+            <div class="planet-name">Jupiter</div>
+        </div>
+        <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg">
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Mass (1024kg)</th>
+        <th>Diameter (km)</th>
+        <th>Density (kg/m3)</th>
+        <th>Gravity (m/s2)</th>
+        <th>Length of day (hours)</th>
+        <th>Distance from Sun (106km)</th>
+        <th>Mean temperature (°C)</th>
+        <th>Number of moons </th>
+        
+    </tr>
+    <tr>
+        <td>Mercury</td>
+        <td>0,33</td>
+        <td>4,879</td>
+        <td>5427</td>
+        <td>3,7</td>
+        <td>4222.6</td>
+        <td>57,9</td>
+        <td>167</td>
+        <td>0 </td>
+        
+    </tr>
+    <tr>
+        <td>Venus</td>
+        <td>4,87</td>
+        <td>12,104</td>
+        <td>5243</td>
+        <td>8,9</td>
+        <td>2802</td>
+        <td>108,2</td>
+        <td>464</td>
+        <td>0 </td>
+        
+    </tr>
+    <tr>
+        <td>Earth</td>
+        <td>5,97</td>
+        <td>12,756</td>
+        <td>5514</td>
+        <td>9,8</td>
+        <td>24</td>
+        <td>149,6</td>
+        <td>15</td>
+        <td>1 </td>
+        
+    </tr>
+    <tr>
+        <td>Mars</td>
+        <td>0,642</td>
+        <td>6,792</td>
+        <td>3933</td>
+        <td>3,7</td>
+        <td>24.7</td>
+        <td>227,9</td>
+        <td>-65</td>
+        <td>2 </td>
+        
+    </tr>
+    <tr>
+        <td>Jupiter</td>
+        <td>1898</td>
+        <td>142,984</td>
+        <td>1326</td>
+        <td>23,1</td>
+        <td>9.9</td>
+        <td>778,6</td>
+        <td>-110</td>
+        <td>67 </td>
+        
+    </tr>
+    <tr>
+        <td>Saturn</td>
+        <td>568</td>
+        <td>120,536</td>
+        <td>687</td>
+        <td>9</td>
+        <td>10.7</td>
+        <td>1433,5</td>
+        <td>-140</td>
+        <td>62 </td>
+        
+    </tr>
+    <tr>
+        <td>Uranus</td>
+        <td>86,8</td>
+        <td>51,118</td>
+        <td>1271</td>
+        <td>8,7</td>
+        <td>17.2</td>
+        <td>2872,5</td>
+        <td>-195</td>
+        <td>27 </td>
+        
+    </tr>
+    <tr>
+        <td>Neptune</td>
+        <td>102</td>
+        <td>49,528</td>
+        <td>1638</td>
+        <td>11</td>
+        <td>16.1</td>
+        <td>4495</td>
+        <td>-200</td>
+        <td>14 </td>
+        
+    </tr>
+    <tr>
+        <td>Pluto</td>
+        <td>0,0146</td>
+        <td>2,37</td>
+        <td>2095</td>
+        <td>0,7</td>
+        <td>153,3</td>
+        <td>5906</td>
+        <td>-225</td>
+        <td>5</td>
+        
+    </tr>
+</table>
+
+    </div>
+    
+</body>
+</html>
